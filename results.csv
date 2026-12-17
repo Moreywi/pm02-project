@@ -1,0 +1,242 @@
+"BehaviorSpace results (NetLogo 7.0.4),""Table version 2.0""";;;;;;
+[run number];algorithm;trash-distribution;robot-count;trash-amount;[step];ticks
+11;Random Walk;Uniform;30;200;214;214
+12;Random Walk;Uniform;30;200;255;255
+4;Random Walk;Uniform;15;200;429;429
+6;Random Walk;Uniform;15;200;419;419
+2;Random Walk;Uniform;15;200;483;483
+10;Random Walk;Uniform;15;200;500;500
+8;Random Walk;Uniform;15;200;450;450
+9;Random Walk;Uniform;15;200;455;455
+7;Random Walk;Uniform;15;200;439;439
+13;Random Walk;Uniform;30;200;209;209
+15;Random Walk;Uniform;30;200;222;222
+21;Random Walk;Uniform;60;200;121;121
+5;Random Walk;Uniform;15;200;434;434
+18;Random Walk;Uniform;30;200;252;252
+3;Random Walk;Uniform;15;200;443;443
+22;Random Walk;Uniform;60;200;135;135
+23;Random Walk;Uniform;60;200;111;111
+14;Random Walk;Uniform;30;200;206;206
+17;Random Walk;Uniform;30;200;221;221
+19;Random Walk;Uniform;30;200;238;238
+20;Random Walk;Uniform;30;200;228;228
+16;Random Walk;Uniform;30;200;231;231
+26;Random Walk;Uniform;60;200;132;132
+24;Random Walk;Uniform;60;200;130;130
+25;Random Walk;Uniform;60;200;118;118
+29;Random Walk;Uniform;60;200;124;124
+28;Random Walk;Uniform;60;200;126;126
+30;Random Walk;Uniform;60;200;127;127
+27;Random Walk;Uniform;60;200;126;126
+32;Random Walk;Clustered;15;200;480;480
+36;Random Walk;Clustered;15;200;430;430
+31;Random Walk;Clustered;15;200;628;628
+38;Random Walk;Clustered;15;200;616;616
+41;Random Walk;Clustered;30;200;346;346
+35;Random Walk;Clustered;15;200;804;804
+42;Random Walk;Clustered;30;200;241;241
+1;Random Walk;Uniform;15;200;465;465
+33;Random Walk;Clustered;15;200;696;696
+44;Random Walk;Clustered;30;200;262;262
+37;Random Walk;Clustered;15;200;634;634
+43;Random Walk;Clustered;30;200;329;329
+34;Random Walk;Clustered;15;200;684;684
+51;Random Walk;Clustered;60;200;166;166
+45;Random Walk;Clustered;30;200;357;357
+47;Random Walk;Clustered;30;200;356;356
+48;Random Walk;Clustered;30;200;300;300
+53;Random Walk;Clustered;60;200;176;176
+50;Random Walk;Clustered;30;200;237;237
+39;Random Walk;Clustered;15;200;739;739
+40;Random Walk;Clustered;15;200;813;813
+52;Random Walk;Clustered;60;200;159;159
+46;Random Walk;Clustered;30;200;336;336
+56;Random Walk;Clustered;60;200;170;170
+55;Random Walk;Clustered;60;200;194;194
+54;Random Walk;Clustered;60;200;238;238
+57;Random Walk;Clustered;60;200;177;177
+60;Random Walk;Clustered;60;200;156;156
+58;Random Walk;Clustered;60;200;179;179
+59;Random Walk;Clustered;60;200;216;216
+49;Random Walk;Clustered;30;200;390;390
+65;Reynolds;Uniform;15;200;3000;3000
+66;Reynolds;Uniform;15;200;3000;3000
+68;Reynolds;Uniform;15;200;3000;3000
+71;Reynolds;Uniform;30;200;1916;1916
+67;Reynolds;Uniform;15;200;3000;3000
+70;Reynolds;Uniform;15;200;3000;3000
+62;Reynolds;Uniform;15;200;3000;3000
+63;Reynolds;Uniform;15;200;3000;3000
+64;Reynolds;Uniform;15;200;3000;3000
+69;Reynolds;Uniform;15;200;3000;3000
+61;Reynolds;Uniform;15;200;3000;3000
+79;Reynolds;Uniform;30;200;1947;1947
+83;Reynolds;Uniform;60;200;1057;1057
+78;Reynolds;Uniform;30;200;2196;2196
+81;Reynolds;Uniform;60;200;1169;1169
+77;Reynolds;Uniform;30;200;2211;2211
+82;Reynolds;Uniform;60;200;1220;1220
+75;Reynolds;Uniform;30;200;2488;2488
+74;Reynolds;Uniform;30;200;2607;2607
+76;Reynolds;Uniform;30;200;2629;2629
+73;Reynolds;Uniform;30;200;2726;2726
+80;Reynolds;Uniform;30;200;2595;2595
+72;Reynolds;Uniform;30;200;2058;2058
+84;Reynolds;Uniform;60;200;1158;1158
+88;Reynolds;Uniform;60;200;1036;1036
+87;Reynolds;Uniform;60;200;1070;1070
+85;Reynolds;Uniform;60;200;1148;1148
+86;Reynolds;Uniform;60;200;1284;1284
+91;Reynolds;Clustered;15;200;3000;3000
+89;Reynolds;Uniform;60;200;1446;1446
+93;Reynolds;Clustered;15;200;3000;3000
+92;Reynolds;Clustered;15;200;3000;3000
+94;Reynolds;Clustered;15;200;3000;3000
+90;Reynolds;Uniform;60;200;1535;1535
+96;Reynolds;Clustered;15;200;3000;3000
+98;Reynolds;Clustered;15;200;3000;3000
+97;Reynolds;Clustered;15;200;3000;3000
+99;Reynolds;Clustered;15;200;3000;3000
+100;Reynolds;Clustered;15;200;3000;3000
+95;Reynolds;Clustered;15;200;3000;3000
+102;Reynolds;Clustered;30;200;3000;3000
+101;Reynolds;Clustered;30;200;3000;3000
+104;Reynolds;Clustered;30;200;3000;3000
+103;Reynolds;Clustered;30;200;3000;3000
+105;Reynolds;Clustered;30;200;3000;3000
+106;Reynolds;Clustered;30;200;3000;3000
+107;Reynolds;Clustered;30;200;3000;3000
+108;Reynolds;Clustered;30;200;3000;3000
+110;Reynolds;Clustered;30;200;3000;3000
+109;Reynolds;Clustered;30;200;3000;3000
+122;Bacterial;Uniform;15;200;472;472
+121;Bacterial;Uniform;15;200;505;505
+116;Reynolds;Clustered;60;200;975;975
+124;Bacterial;Uniform;15;200;442;442
+123;Bacterial;Uniform;15;200;489;489
+125;Bacterial;Uniform;15;200;447;447
+126;Bacterial;Uniform;15;200;516;516
+111;Reynolds;Clustered;60;200;2046;2046
+127;Bacterial;Uniform;15;200;485;485
+128;Bacterial;Uniform;15;200;444;444
+131;Bacterial;Uniform;30;200;251;251
+129;Bacterial;Uniform;15;200;480;480
+130;Bacterial;Uniform;15;200;475;475
+132;Bacterial;Uniform;30;200;241;241
+133;Bacterial;Uniform;30;200;226;226
+135;Bacterial;Uniform;30;200;241;241
+134;Bacterial;Uniform;30;200;251;251
+136;Bacterial;Uniform;30;200;240;240
+137;Bacterial;Uniform;30;200;237;237
+138;Bacterial;Uniform;30;200;251;251
+140;Bacterial;Uniform;30;200;242;242
+141;Bacterial;Uniform;60;200;143;143
+139;Bacterial;Uniform;30;200;257;257
+142;Bacterial;Uniform;60;200;135;135
+143;Bacterial;Uniform;60;200;126;126
+144;Bacterial;Uniform;60;200;140;140
+145;Bacterial;Uniform;60;200;138;138
+147;Bacterial;Uniform;60;200;140;140
+146;Bacterial;Uniform;60;200;152;152
+148;Bacterial;Uniform;60;200;139;139
+149;Bacterial;Uniform;60;200;152;152
+113;Reynolds;Clustered;60;200;1862;1862
+150;Bacterial;Uniform;60;200;127;127
+154;Bacterial;Clustered;15;200;386;386
+151;Bacterial;Clustered;15;200;529;529
+118;Reynolds;Clustered;60;200;1859;1859
+152;Bacterial;Clustered;15;200;778;778
+153;Bacterial;Clustered;15;200;873;873
+155;Bacterial;Clustered;15;200;801;801
+157;Bacterial;Clustered;15;200;538;538
+156;Bacterial;Clustered;15;200;808;808
+158;Bacterial;Clustered;15;200;551;551
+159;Bacterial;Clustered;15;200;612;612
+161;Bacterial;Clustered;30;200;391;391
+163;Bacterial;Clustered;30;200;241;241
+160;Bacterial;Clustered;15;200;709;709
+162;Bacterial;Clustered;30;200;496;496
+114;Reynolds;Clustered;60;200;2303;2303
+165;Bacterial;Clustered;30;200;366;366
+166;Bacterial;Clustered;30;200;379;379
+164;Bacterial;Clustered;30;200;442;442
+167;Bacterial;Clustered;30;200;255;255
+168;Bacterial;Clustered;30;200;265;265
+170;Bacterial;Clustered;30;200;219;219
+171;Bacterial;Clustered;60;200;171;171
+169;Bacterial;Clustered;30;200;367;367
+174;Bacterial;Clustered;60;200;128;128
+172;Bacterial;Clustered;60;200;183;183
+173;Bacterial;Clustered;60;200;199;199
+175;Bacterial;Clustered;60;200;170;170
+176;Bacterial;Clustered;60;200;159;159
+177;Bacterial;Clustered;60;200;152;152
+179;Bacterial;Clustered;60;200;148;148
+178;Bacterial;Clustered;60;200;178;178
+180;Bacterial;Clustered;60;200;195;195
+181;Stochastic Gradient;Uniform;15;200;361;361
+182;Stochastic Gradient;Uniform;15;200;357;357
+183;Stochastic Gradient;Uniform;15;200;358;358
+184;Stochastic Gradient;Uniform;15;200;343;343
+185;Stochastic Gradient;Uniform;15;200;359;359
+186;Stochastic Gradient;Uniform;15;200;338;338
+115;Reynolds;Clustered;60;200;2566;2566
+187;Stochastic Gradient;Uniform;15;200;360;360
+188;Stochastic Gradient;Uniform;15;200;348;348
+191;Stochastic Gradient;Uniform;30;200;193;193
+192;Stochastic Gradient;Uniform;30;200;204;204
+193;Stochastic Gradient;Uniform;30;200;199;199
+194;Stochastic Gradient;Uniform;30;200;179;179
+189;Stochastic Gradient;Uniform;15;200;372;372
+190;Stochastic Gradient;Uniform;15;200;367;367
+195;Stochastic Gradient;Uniform;30;200;185;185
+202;Stochastic Gradient;Uniform;60;200;99;99
+196;Stochastic Gradient;Uniform;30;200;195;195
+201;Stochastic Gradient;Uniform;60;200;100;100
+197;Stochastic Gradient;Uniform;30;200;188;188
+203;Stochastic Gradient;Uniform;60;200;114;114
+198;Stochastic Gradient;Uniform;30;200;184;184
+199;Stochastic Gradient;Uniform;30;200;201;201
+200;Stochastic Gradient;Uniform;30;200;197;197
+204;Stochastic Gradient;Uniform;60;200;105;105
+205;Stochastic Gradient;Uniform;60;200;114;114
+207;Stochastic Gradient;Uniform;60;200;102;102
+206;Stochastic Gradient;Uniform;60;200;107;107
+208;Stochastic Gradient;Uniform;60;200;109;109
+210;Stochastic Gradient;Uniform;60;200;104;104
+209;Stochastic Gradient;Uniform;60;200;108;108
+120;Reynolds;Clustered;60;200;2042;2042
+211;Stochastic Gradient;Clustered;15;200;364;364
+212;Stochastic Gradient;Clustered;15;200;352;352
+214;Stochastic Gradient;Clustered;15;200;348;348
+217;Stochastic Gradient;Clustered;15;200;407;407
+218;Stochastic Gradient;Clustered;15;200;380;380
+215;Stochastic Gradient;Clustered;15;200;411;411
+213;Stochastic Gradient;Clustered;15;200;471;471
+216;Stochastic Gradient;Clustered;15;200;481;481
+221;Stochastic Gradient;Clustered;30;200;199;199
+117;Reynolds;Clustered;60;200;2888;2888
+223;Stochastic Gradient;Clustered;30;200;221;221
+219;Stochastic Gradient;Clustered;15;200;398;398
+220;Stochastic Gradient;Clustered;15;200;426;426
+226;Stochastic Gradient;Clustered;30;200;230;230
+222;Stochastic Gradient;Clustered;30;200;302;302
+225;Stochastic Gradient;Clustered;30;200;256;256
+224;Stochastic Gradient;Clustered;30;200;279;279
+227;Stochastic Gradient;Clustered;30;200;305;305
+228;Stochastic Gradient;Clustered;30;200;290;290
+234;Stochastic Gradient;Clustered;60;200;133;133
+235;Stochastic Gradient;Clustered;60;200;116;116
+236;Stochastic Gradient;Clustered;60;200;114;114
+231;Stochastic Gradient;Clustered;60;200;147;147
+229;Stochastic Gradient;Clustered;30;200;261;261
+232;Stochastic Gradient;Clustered;60;200;145;145
+233;Stochastic Gradient;Clustered;60;200;172;172
+230;Stochastic Gradient;Clustered;30;200;274;274
+237;Stochastic Gradient;Clustered;60;200;119;119
+240;Stochastic Gradient;Clustered;60;200;111;111
+238;Stochastic Gradient;Clustered;60;200;120;120
+239;Stochastic Gradient;Clustered;60;200;176;176
+119;Reynolds;Clustered;60;200;2611;2611
+112;Reynolds;Clustered;60;200;2444;2444
